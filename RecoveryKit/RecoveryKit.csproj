@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>RecoveryKit</AssemblyName>
+    <RootNamespace>RecoveryKit</RootNamespace>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Windows Recovery Kit</AssemblyTitle>
+    <Description>Windows system recovery and repair toolkit</Description>
+  </PropertyGroup>
+
+</Project>
